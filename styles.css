@@ -1,0 +1,561 @@
+/* Resetting some default styles for consistency */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background: /*linear-gradient(to bottom right, #f0f0f0, #d3d3d3), */url('123.jpg') repeat fixed center ; 
+    /* background: linear-gradient(to left, rgba(2, 42, 83, 0.9), rgba(70, 70, 70, 0.9)); */
+    background:brightness(1.2);
+    scroll-behavior: smooth;
+    background-size: cover;
+    margin-top: 0%;
+    margin-bottom: 10%;
+    color: #333;
+    transition: background 1s, color 1s;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Section */
+/* Updated Header Section */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 51, 102, 0.9);
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Align buttons and logo */
+}
+
+header .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #ffcc00;
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px; /* Adjust spacing around the logo */
+}
+
+header .logo-container img {
+    width: 120px; /* Adjust the logo size */
+    height: auto;
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(to right, rgba(2, 42, 83, 0.9), rgba(70, 70, 70, 0.9));
+    top: 0;
+    right: 0;
+    padding: 100px 0;
+    color: white;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    margin-top: 0px; /* Prevents overlap with fixed header */
+    
+}
+
+
+.hero-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+.hero-content p {
+    font-size: 1.1em;
+    margin-bottom: 1em;
+}
+
+/* Hero Section */
+#hero2 {
+    background: linear-gradient(to right, rgba(2, 42, 83, 0.9), rgba(70, 70, 70, 0.9));
+    top: 0;
+    right: 0;
+    padding: 100px 0;
+    color: white;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    margin-top: 0px; /* Prevents overlap with fixed header */
+    
+}
+
+
+.hero2-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+.hero2-content p {
+    font-size: 1.1em;
+    margin-bottom: 1em;
+}
+
+
+.cta-btn {
+    background-color: #ffcc00;
+    text-decoration: none;
+    color: #333;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    transition: background-color 1s ease, transform 1s ease;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.cta-btn:hover {
+    background-color: #333;
+    color: #ffcc00;
+    transform: scale(1.05);
+}
+
+/* Accordion Styles */
+#accordion {
+    padding: 20px;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+}
+
+.accordion-button {
+    background-color: #3399ff;
+    color: white;
+    padding: 10px;
+    font-size: 1.1em;
+    text-align: left;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.accordion-button:hover {
+    background-color: #ffcc00;
+}
+
+.accordion-content {
+    padding: 10px;
+    display: none;
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+
+
+
+/* Carousel Section */
+.carousel-section {
+    padding: 4rem 5%;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.carousel {
+    width: 100%;
+    overflow: hidden;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.carousel-track {
+    display: flex;
+    animation: slide 10s infinite linear;
+}
+
+.carousel-track img {
+    width: 100%;
+    flex-shrink: 0;
+    max-width: 800px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    33% {
+        transform: translateX(-100%);
+    }
+    66% {
+        transform: translateX(-200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* Event Grid Layout */
+#content {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: 0%;
+    justify-content: space-between;
+    padding: 40px;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.event-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+    /* overflow-x: auto; Allows horizontal scrolling if necessary */
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #3399ff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    width: 250px; /* Adjust the width of each card */
+    scrollbar-width: 0px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.event-details {
+    display: none;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.card:hover .event-details {
+    display: block;
+}
+
+/* Color-coded Event Categories */
+.music {
+    background-color: #f7c1b7;
+}
+
+.outdoor {
+    background-color: #98d8b7;
+}
+
+.food {
+    background-color: #f9e4a5;
+}
+
+.business-card {
+    border-left: 5px solid #3399ff;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card h3 {
+    color: #003366;
+    font-size: 1.3em;
+}
+
+.card p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Footer Section */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 51, 102, 0.9);
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.8em;
+    margin-top: 20px;
+    z-index: 999;
+}
+
+/* Dark Mode Toggle Styles */
+.dark-mode-toggle-container {
+    position: fixed;
+    top: 50px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 1000;
+    padding: 5px 10px;
+    border-radius: 10px;
+    transition: background 0.5s ease;
+}
+
+.dark-mode-checkbox {
+    display: none;
+}
+
+.dark-mode-toggle-label {
+    background: rgba(2, 42, 83, 0.9);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    /* text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); */
+    transition: background 0.5s ease, color 0.5s ease, transform 0.3s ease;
+}
+
+.dark-mode-toggle-label:hover {
+    background: #555;
+    color: #ffcc00;
+    transform: scale(1.05); /* Subtle zoom effect */
+}
+
+.dark-mode-checkbox:checked + .dark-mode-toggle-label {
+    background: #ffcc00;
+    color: #333;
+    /* box-shadow: 0 4px 8px rgba(255, 204, 0, 0.6); Glow effect for checked state */
+}
+
+/* Button Text Change When Dark Mode is Enabled */
+.dark-mode-checkbox:checked + .dark-mode-toggle-label {
+    content: "Disable Dark Mode";
+}
+
+/* Additional Hover Effect for Checked State */
+.dark-mode-checkbox:checked + .dark-mode-toggle-label:hover {
+    background: #ffe066; /* Slightly lighter yellow on hover */
+}
+
+/* Dark Mode Styles */
+.dark-mode-checkbox:checked ~ body {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+.dark-mode-checkbox:checked ~ body header {
+    background-color: rgba(30, 30, 30, 0.9);
+}
+
+.dark-mode-checkbox:checked ~ body header nav ul li a {
+    color: #e0e0e0;
+}
+
+.dark-mode-checkbox:checked ~ body header nav ul li a:hover {
+    color: #ffcc00;
+}
+
+.dark-mode-checkbox:checked ~ body #hero {
+    background: linear-gradient(to right, rgba(40, 40, 40, 0.9), rgba(70, 70, 70, 0.9));
+    color: #e0e0e0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode-checkbox:checked ~ body .cta-btn {
+    background-color: #444;
+    color: #ffcc00;
+}
+
+.dark-mode-checkbox:checked ~ body .cta-btn:hover {
+    background-color: #ffcc00;
+    color: #333;
+}
+
+.dark-mode-checkbox:checked ~ body .card {
+    background-color: #333;
+    color: #e0e0e0;
+}
+
+.dark-mode-checkbox:checked ~ body footer {
+    background-color: rgba(20, 20, 20, 0.9);
+}
+.dark-mode #carousel .carousel-container {
+    background-color: rgba(30, 30, 30, 0.7);
+}
+
+
+/* Footer Section */
+footer {
+    margin-top: 30px;
+    font-size: 0.9em;
+    width: 100%;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+}
+/* Dark Mode Styles */
+.dark-mode {
+    background: /*linear-gradient(to bottom right, #121212, #333),*/ url('Dark.jpeg') repeat fixed center;
+    background-size: cover;
+    transition: background 1s, color 1s;
+    background-position: center;
+    color: #e0e0e0;
+}
+
+.dark-mode header {
+    background-color: rgba(30, 30, 30, 0.9);
+}
+
+.dark-mode header nav ul li a {
+    color: #e0e0e0;
+}
+
+.dark-mode header nav ul li a:hover {
+    color: #ffcc00;
+}
+
+.dark-mode #hero {
+    background: linear-gradient(to right, rgba(40, 40, 40, 0.9), rgba(70, 70, 70, 0.9));
+    color: #e0e0e0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode .cta-btn {
+    background-color: #444;
+    color: #ffcc00;
+}
+
+.dark-mode .cta-btn:hover {
+    background-color: #ffcc00;
+    color: #333;
+}
+
+.dark-mode .card {
+    background-color: #333;
+    color: #e0e0e0;
+}
+
+.dark-mode footer {
+    background-color: rgba(20, 20, 20, 0.9);
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    /* Fixes the issue with footer when screen height is smaller */
+    footer {
+        position: fixed;
+        bottom: 0;
+        margin: 0 10px;
+    }
+}
+/* Contact Form Styling */
+.form-card {
+    width: 900px; /* Adjust width for larger form */
+    height: 450px;
+    margin: 50px auto; /* Center the form */
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%; /* Full width for input fields */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: none; /* Disable resizing */
+}
+
+.contact-form button {
+    width: 100%; /* Full-width submit button */
+    padding: 15px;
+    font-size: 1.2em;
+    background-color: #3399ff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #003366;
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+/* Responsive Design for Contact Form */
+@media (max-width: 768px) {
+    .form-card {
+        width: 90%; /* Shrink width for smaller screens */
+        padding: 20px;
+    }
+
+    .contact-form button {
+        font-size: 1em;
+        padding: 10px;
+    }
+}

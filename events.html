@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Events</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="margin-right: 0;">
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle-container">
+        <input type="checkbox" id="dark-mode-checkbox" class="dark-mode-checkbox" aria-label="Toggle dark mode">
+        <label for="dark-mode-checkbox" class="dark-mode-toggle-label"><span class="button-text">Dark Mode</span></label>
+    </div>
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <!-- Left Navigation -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="news.html">Community News</a></li>
+                    <li><a href="events.html">Local Events</a></li>
+                </ul>
+            </nav>
+    
+            <!-- Logo -->
+            <a href="index.html"> <div class="logo-container">
+                <img src="logo.png" alt="Community Hub Logo">
+            </div></a>
+    
+            <!-- Right Navigation -->
+            <nav>
+                <ul>
+                    <li><a href="business.html">Local Businesses</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Local Events</h1>
+            <p>Find exciting events happening in our community.</p>
+            <a href="#content" class="cta-btn">View Events</a>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section id="content" style="margin-right: 0;">
+        <!-- Event Card Grid -->
+        <div class="event-grid">
+            <!-- Event Card -->
+            <div class="card event-card music">
+                <h3>Annual Community Fair</h3>
+                <p>Join us this Saturday for games, food, and family fun!</p>
+                <div class="event-details">
+                    <p><strong>Date:</strong> Saturday, Nov 12</p>
+                    <p><strong>Location:</strong> Community Center</p>
+                    <p><strong>Description:</strong> A fun-filled day with games, food stalls, and family-friendly activities.</p>
+                </div>
+            </div>
+
+            <!-- Another Event Card -->
+            <div class="card event-card outdoor">
+                <h3>Outdoor Movie Night</h3>
+                <p>Enjoy a free movie under the stars at the local park this Friday evening!</p>
+                <div class="event-details">
+                    <p><strong>Date:</strong> Friday, Nov 10</p>
+                    <p><strong>Location:</strong> Local Park</p>
+                    <p><strong>Description:</strong> Watch a classic movie outdoors with free popcorn and snacks.</p>
+                </div>
+            </div>
+
+            <!-- Additional Event Cards -->
+            <div class="card event-card food">
+                <h3>Food Truck Festival</h3>
+                <p>Taste a variety of dishes from local food trucks this Sunday!</p>
+                <div class="event-details">
+                    <p><strong>Date:</strong> Sunday, Nov 13</p>
+                    <p><strong>Location:</strong> Main Street</p>
+                    <p><strong>Description:</strong> A celebration of food with a variety of local food trucks offering delicious meals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2024 Community Hub. All Rights Reserved.</p>
+    </footer>
+    
+    <!-- JavaScript to Toggle Dark Mode -->
+    <script>
+        const darkModeCheckbox = document.getElementById('dark-mode-checkbox');
+        const darkModeLabel = document.querySelector('.dark-mode-toggle-label');
+
+        // Initialize state from localStorage
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            document.body.classList.add('dark-mode');
+            darkModeCheckbox.checked = true;
+            darkModeLabel.innerHTML = 'Light Mode'; // Change button text when dark mode is on
+        }
+
+        // Event Listener to Toggle Dark Mode
+        darkModeCheckbox.addEventListener('change', () => {
+            if (darkModeCheckbox.checked) {
+                document.body.classList.add('dark-mode');
+                localStorage.setItem('darkMode', 'enabled');
+                darkModeLabel.innerHTML = 'Light Mode';
+            } else {
+                document.body.classList.remove('dark-mode');
+                localStorage.setItem('darkMode', 'disabled');
+                darkModeLabel.innerHTML = 'Dark Mode';
+            }
+        });
+    </script>
+    
+</body>
+</html>

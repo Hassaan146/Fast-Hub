@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Businesses</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle-container">
+        <input type="checkbox" id="dark-mode-checkbox" class="dark-mode-checkbox" aria-label="Toggle dark mode">
+        <label for="dark-mode-checkbox" class="dark-mode-toggle-label"><span class="button-text">Dark Mode</span></label>
+    </div>
+   <!-- Header Section -->
+   <header>
+    <div class="nav-container">
+        <!-- Left Navigation -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="news.html">Community News</a></li>
+                <li><a href="events.html">Local Events</a></li>
+            </ul>
+        </nav>
+
+        <!-- Logo -->
+        <a href="index.html"> <div class="logo-container">
+            <img src="logo.png" alt="Community Hub Logo">
+        </div></a>
+
+        <!-- Right Navigation -->
+        <nav>
+            <ul>
+                <li><a href="business.html">Local Businesses</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Local Businesses</h1>
+            <p>Support and discover local businesses that make our community unique.</p>
+            <a href="#content" class="cta-btn">Explore More</a>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section id="content">
+        <!-- Business Card -->
+        <div class="card business-card">
+            <h3>Artisan Bakery</h3>
+            <p>Freshly baked goods made from locally sourced ingredients.</p>
+        </div>
+
+        <!-- Another Business Card -->
+        <div class="card business-card">
+            <h3>Handcrafted Furniture</h3>
+            <p>Custom furniture pieces made with love by local artisans.</p>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2024 Community Hub. All Rights Reserved.</p>
+    </footer>
+    <!-- JavaScript to Toggle Dark Mode -->
+    <script>
+        const darkModeCheckbox = document.getElementById('dark-mode-checkbox');
+        const darkModeLabel = document.querySelector('.dark-mode-toggle-label');
+
+        // Initialize state from localStorage
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            document.body.classList.add('dark-mode');
+            darkModeCheckbox.checked = true;
+            darkModeLabel.innerHTML = 'Light Mode'; // Change button text when dark mode is on
+        }
+
+        // Event Listener to Toggle Dark Mode
+        darkModeCheckbox.addEventListener('change', () => {
+            if (darkModeCheckbox.checked) {
+                document.body.classList.add('dark-mode');
+                localStorage.setItem('darkMode', 'enabled');
+                darkModeLabel.innerHTML = 'Light Mode';
+            } else {
+                document.body.classList.remove('dark-mode');
+                localStorage.setItem('darkMode', 'disabled');
+                darkModeLabel.innerHTML = 'Dark Mode';
+            }
+        });
+    </script>
+</body>
+</html>
